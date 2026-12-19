@@ -1,0 +1,99 @@
+# CineMatch dual-mode theme (Dark & Light)
+# Users can switch between Dark, Light, and System via ⋮ → Settings → Appearance
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["40px", "28px", "22px", "18px", "15px", "13px"]
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+[theme.dark]
+primaryColor = "#E50914"
+backgroundColor = "#0B0D12"
+secondaryBackgroundColor = "#141824"
+textColor = "#F3F4F6"
+linkColor = "#A78BFA"
+borderColor = "#2A3042"
+codeBackgroundColor = "#1B2030"
+codeTextColor = "#E9D5FF"
+redColor = "#EF4444"
+orangeColor = "#F97316"
+yellowColor = "#FACC15"
+greenColor = "#22C55E"
+blueColor = "#60A5FA"
+violetColor = "#8B5CF6"
+grayColor = "#94A3B8"
+chartCategoricalColors = ["#E50914", "#8B5CF6", "#EC4899", "#F59E0B", "#38BDF8", "#22C55E", "#94A3B8"]
+chartSequentialColors = ["#1E1B4B", "#312E81", "#4C1D95", "#6D28D9", "#7C3AED", "#9333EA", "#C026D3", "#DB2777", "#E11D48", "#E50914"]
+dataframeBorderColor = "#2A3042"
+dataframeHeaderBackgroundColor = "#141824"
+dataframeHeaderTextColor = "#F3F4F6"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F121A"
+secondaryBackgroundColor = "#181C2B"
+textColor = "#F3F4F6"
+linkColor = "#A78BFA"
+borderColor = "#252B3D"
+codeBackgroundColor = "#1E2436"
+codeTextColor = "#E9D5FF"
+primaryColor = "#E50914"
+dataframeBorderColor = "#252B3D"
+dataframeHeaderBackgroundColor = "#181C2B"
+dataframeHeaderTextColor = "#F3F4F6"
+paddingTop = "0.75rem"
+paddingBottom = "1rem"
+
+[theme.light]
+primaryColor = "#C8102E"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#6D28D9"
+borderColor = "#E2E8F0"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#5B21B6"
+redColor = "#DC2626"
+orangeColor = "#EA580C"
+yellowColor = "#CA8A04"
+greenColor = "#16A34A"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+grayColor = "#475569"
+chartCategoricalColors = ["#C8102E", "#7C3AED", "#DB2777", "#D97706", "#0284C7", "#16A34A", "#475569"]
+chartSequentialColors = ["#EDE9FE", "#DDD6FE", "#C4B5FD", "#A78BFA", "#8B5CF6", "#7C3AED", "#C026D3", "#DB2777", "#E11D48", "#C8102E"]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.light.sidebar]
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#6D28D9"
+borderColor = "#CBD5E1"
+codeBackgroundColor = "#E2E8F0"
+codeTextColor = "#5B21B6"
+primaryColor = "#C8102E"
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#E2E8F0"
+dataframeHeaderTextColor = "#0F172A"
+paddingTop = "0.75rem"
+paddingBottom = "1rem"
+
+[server]
+headless = true
